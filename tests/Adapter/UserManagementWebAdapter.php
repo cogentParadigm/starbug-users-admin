@@ -13,7 +13,7 @@ class UserManagementWebAdapter extends CrudWebAdapter implements UserManagementA
   protected string $basePath = 'admin/users';
   protected string $entityLabel = 'User';
   protected string $entity = 'users';
-  protected string $tableSelector = 'table[data-dojo-type="starbug/grid/PagedGrid"]';
+  protected string $tableSelector = 'table[data-dojo-type="starbug/grid/PagedGrid"], .dgrid-header table';
   protected array $listColumns = [
     'First Name', 'Last Name', 'Email', 'Last Visit', 'Groups', 'Status', 'Options'
   ];
